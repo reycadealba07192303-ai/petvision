@@ -1,0 +1,26 @@
+*.iml
+.gradle
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# App build output
+app/build/
+
+# PetVision temporary cleanup files
+phase4*_backup*/
+apply_phase4*.ps1
+/release-key
+
+# Machine-local and generated files
+local.properties
+.kotlin/
+*.bak
+*.jks
+*.keystore
+
+# Client design files (kept local, not published)
+design-assets/

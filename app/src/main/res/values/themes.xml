@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style
+        name="Theme.PetVision"
+        parent="android:Theme.Material.Light.NoActionBar">
+
+        <!-- Startup background used before Compose draws the UI -->
+        <item name="android:windowBackground">#B1D7FD</item>
+
+        <!-- Keep the startup window visually consistent with the app -->
+        <item name="android:colorAccent">#135496</item>
+
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:statusBarColor">#B1D7FD</item>
+
+    </style>
+
+</resources>

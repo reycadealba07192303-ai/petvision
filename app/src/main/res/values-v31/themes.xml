@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style
+        name="Theme.PetVision"
+        parent="android:Theme.Material.Light.NoActionBar">
+
+        <!-- Android 12+ native splash screen -->
+        <item name="android:windowSplashScreenBackground">#B1D7FD</item>
+
+        <!-- Pet Vision launcher icon -->
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+
+        <!-- Short native icon animation -->
+        <item name="android:windowSplashScreenAnimationDuration">300</item>
+
+        <!-- Normal application/window settings -->
+        <item name="android:windowBackground">#B1D7FD</item>
+        <item name="android:colorAccent">#135496</item>
+
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:statusBarColor">#B1D7FD</item>
+
+    </style>
+
+</resources>
